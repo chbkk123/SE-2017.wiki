@@ -16,6 +16,7 @@
 >![](http://postfiles13.naver.net/MjAxNzA0MjdfNTYg/MDAxNDkzMjc4MjQ1NzY1.w2ZwOS8WSx9LeQDVFwOzs_EhL7-H25T1a-xAB5HW8Kgg.kE3Hdi4z1doYlJWaD4m0TcmhYUZSpo_SBDXAwafF01kg.PNG.chbkk123/%EB%A9%94%EB%AA%A8%EC%9E%91%EC%84%B1.PNG?type=w3)는 새 메모를 입력하는 화면으로 이동하는 기능을 지니고 있으며, 어느 화면에서도 이 두 버튼은 작동하기 때문에 메모를 수정하거나 작성하고 있을때 클릭하지 않도록 주의하는 편이 좋습니다.
 
 기본적으로 아무런 메모도 작성되어있지 않다면, 메인 화면에서는 상단의 틀 이외에는 아무것도 표시되지 않습니다.
+
 ![](http://postfiles3.naver.net/MjAxNzA0MjdfMzcg/MDAxNDkzMjc4MjQ2ODUx.xdpEbEI80nyS8ye8ohGszQ6PwRaAUA-AGLKrDyV-cRUg._Hy19KLev4dx4qDA23ZTNR0SNB_cCDloKWuybZ0oE90g.PNG.chbkk123/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4.PNG?type=w3)
 
 
